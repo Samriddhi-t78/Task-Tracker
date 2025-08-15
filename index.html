@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productivity & Self Tracker</title>
+<link rel ="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Top Nav Bar -->
+<div id="topBar">
+    <div class="profile-section">
+        <span id="profileBtn">Profile</span>
+        <div id="profilePopup" class="hidden">
+            <p><strong>Name:</strong> Samriddhi</p>
+            <p><strong>Email:</strong> me001working@gmail.com</p>
+            <p><strong>Member since:</strong> Aug 2025</p>
+        </div>
+    </div>
+
+    <div class="datetime">
+        <span id="todayDate"></span>
+        <span id="todayTime"></span>
+        <span id="todayDay"></span>
+    </div>
+</div>
+<!-- ====== Sidebar ====== -->
+<nav>
+    <h2>Dashboard</h2>
+    <button data-section="tasksSection" class="active">Tasks</button>
+    <button data-section="selfSection">Self Tracker</button>
+    <button data-section="habitSection">Habit Tracker</button>
+    <button data-section="diarySection">Diary Entry</button>
+
+    <div class="calendar-box">
+        <label style="font-size:0.9rem;">View by Date:</label>
+        <input type="date" id="calendarDate">
+    </div>
+</nav>
+
+<!-- ====== Main Content ====== -->
+<main>
+    <!-- Tasks -->
+    <section id="tasksSection" class="active">
+        <h2>To-Do List</h2>
+        <input type="text" id="taskInput" placeholder="New task...">
+        <button id="addTaskBtn">Add Task</button>
+        <div id="taskList"></div>
+    </section>
+
+    <!-- Self Tracker -->
+    <section id="selfSection">
+        <h2>Self Tracker</h2>
+        <h3>Mood</h3>
+        <select id="moodSelect">
+            <option value="">Select mood</option>
+            <option>😊 Happy</option>
+            <option>😐 Neutral</option>
+            <option>😔 Sad</option>
+        </select>
+        <h3>Hours Slept</h3>
+        <input type="number" id="hoursSlept" placeholder="Hours slept">
+        <button id="saveSelfBtn">Save</button>
+    </section>
+
+    <!-- Habit Tracker -->
+    <section id="habitSection">
+    <h2>Daily Habits</h2>
+    
+    <h3>Recommended Habits</h3>
+    <div id="recommendedHabits">
+        <button class="recommend-btn">Morning Walk</button>
+        <button class="recommend-btn">Reading</button>
+        <button class="recommend-btn">Exercise</button>
+        <button class="recommend-btn">Meditation</button>
+    </div>
+
+    <h3>Your Habits</h3>
+    <div id="habitList"></div>
+
+    <input type="text" id="newHabitInput" placeholder="Add new habit...">
+    <button id="addHabitBtn">Add Habit</button>
+    
+    <br><br>
+    <button id="saveHabitsBtn">Save Habits</button>
+</section>
+
+    <!-- Diary Entry -->
+    <section id="diarySection">
+        <h2>Diary Entry</h2>
+        <textarea id="diaryEntry" placeholder="Write about your day..."></textarea>
+        <button id="saveDiaryBtn">Save Entry</button>
+    </section>
+</main>
+
+</body>
+<script src="index.js"></script>
+</html>
+
